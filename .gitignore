@@ -3,6 +3,12 @@ __pycache__/
 *.py[codz]
 *$py.class
 
+# Credential json files
+*.cred
+
+# Output files
+*.csv
+
 # C extensions
 *.so
 
